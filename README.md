@@ -2,49 +2,98 @@
 
 ### Intelligent Resume Screening & Candidate Analysis
 
-**Find relevant candidates. Understand their strengths. Make better-informed hiring decisions.**
+An evidence-driven AI-assisted resume screening and candidate analysis solution.
 
-VectorTex is an AI-assisted recruitment solution designed to help recruiters evaluate resumes against job descriptions through structured analysis, semantic matching and candidate ranking.
+## Overview
+
+VectorTex helps recruiters evaluate resumes against job descriptions through structured candidate analysis, deterministic matching, semantic similarity, scoring and ranking.
+
+The system combines requirement-based evaluation with semantic analysis to identify relevant candidate experience beyond simple keyword matching.
+
+## How VectorTex Works
+
+```text
+Resume + Job Description
+          ↓
+     Resume Parsing
+          ↓
+   Candidate Extraction
+          ↓
+  Job Requirement Analysis
+          ↓
+  Deterministic Matching
+          ↓
+    Semantic Matching
+          ↓
+    Candidate Ranking
+          ↓
+  Explainable Candidate
+       Intelligence
+          ↓
+    Recruiter Dashboard
+```
 
 ## Key Features
 
-- **Resume Parsing:** Extract relevant information from uploaded resumes.
-- **Job Description Analysis:** Identify required skills, qualifications and experience.
-- **Deterministic Matching:** Evaluate candidates against defined job requirements.
-- **Semantic Matching:** Identify relevant experience using contextual meaning.
-- **Candidate Ranking:** Rank applicants according to their suitability for a role.
-- **Skill Gap Analysis:** Identify matching and missing skills.
-- **Candidate Comparison:** Compare shortlisted candidates.
-- **Explainable Analysis:** Present supporting evidence behind matching results.
+- **Resume Parsing** – Extract relevant candidate information from resumes.
+- **Job Description Analysis** – Identify required skills, qualifications and experience.
+- **Deterministic Matching** – Evaluate candidates against explicit job requirements.
+- **Semantic Matching** – Identify relevant experience through contextual similarity.
+- **Candidate Scoring** – Generate structured candidate matching scores.
+- **Candidate Ranking** – Rank applicants according to their suitability for a position.
+- **Explainable Matching** – Provide supporting evidence behind matching results.
+- **Skill Gap Analysis** – Identify matched and missing skills.
+- **Candidate Intelligence** – Generate additional structured candidate insights.
+- **Interview Intelligence** – Support further candidate evaluation.
+- **Candidate Comparison** – Compare shortlisted applicants.
+- **Interactive Dashboard** – Present candidate analysis and results.
 
-## How It Works
+## Technology Overview
 
-1. Upload a job description.
-2. Upload candidate resumes.
-3. Extract and structure candidate information.
-4. Evaluate candidates against job requirements.
-5. Generate matching scores and explanations.
-6. Review and compare ranked candidates.
+VectorTex is developed using:
 
-## Who Is It For?
+- **Python** – Core application development
+- **PyMuPDF** – PDF resume extraction
+- **Sentence Transformers** – Semantic embeddings
+- **Scikit-learn** – Machine-learning utilities and similarity processing
+- **FastAPI** – Backend REST API
+- **Uvicorn** – API server
+- **Streamlit** – Interactive dashboard
+- **NumPy / Pandas** – Data processing
+
+## Candidate Evaluation Approach
+
+VectorTex combines two complementary evaluation approaches:
+
+**1. Deterministic Matching**
+
+Evaluates explicit candidate-job alignment using structured requirements such as skills, education and experience.
+
+**2. Semantic Matching**
+
+Uses sentence embeddings to evaluate contextual relevance between job requirements and candidate evidence.
+
+These approaches contribute to candidate scoring, ranking and explainable evaluation results.
+
+## Designed For
 
 - Recruitment professionals
 - HR teams
 - Talent acquisition specialists
 - Recruitment agencies
-- Organizations handling multiple job applications
+- Organizations managing multiple job applications
 
-## Our Approach
+## Product Status
 
-VectorTex combines structured requirement-based evaluation with semantic analysis to provide a broader understanding of candidate relevance.
+VectorTex is being developed as a commercial recruitment intelligence product.
 
-It is designed to assist recruiters, not replace human hiring decisions. Final candidate selection should always involve human review.
+The product is undergoing further development, with additional capabilities and editions planned.
 
-## Product Development
+## Important Note
 
-VectorTex is undergoing further development as a commercial recruitment intelligence product.
+VectorTex is designed to assist recruitment professionals in evaluating candidate suitability. It does not replace human judgment or final hiring decisions.
 
-Additional product capabilities and editions are being planned.
+All candidate evaluations should be reviewed by qualified recruitment professionals.
 
 ---
 
